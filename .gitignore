@@ -34,6 +34,7 @@ build/
 
 coffeshop-backend/target/
 coffeshop-backend/.mvn/wrapper/maven-wrapper.jar
+coffeshop-backend/.mvn/wrapper/
 coffeshop-backend/mvnw
 coffeshop-backend/mvnw.cmd
 coffeshop-backend/.idea/
