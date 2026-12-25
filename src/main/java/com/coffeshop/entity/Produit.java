@@ -25,5 +25,4 @@ public class Produit {
     public void setPrix(double prix) { this.prix = prix; }
     public String getCategorie() { return categorie; }
     public void setCategorie(String categorie) { this.categorie = categorie; }
-
 }

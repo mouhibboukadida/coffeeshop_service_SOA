@@ -5,10 +5,12 @@ import org.springframework.web.client.RestTemplate;
 import java.util.Map;
 
 @Service
-public class ExternalService {
+public class ExternalService implements IExternalService {
 
     private final RestTemplate restTemplate = new RestTemplate();
 
+    @Override
+    @SuppressWarnings("unchecked")
     public double getTauxChangeEURtoTND() {
         try {
             String url = "https://api.exchangerate-api.com/v4/latest/EUR";

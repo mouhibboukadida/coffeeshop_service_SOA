@@ -6,7 +6,6 @@ import jakarta.persistence.*;
 @Entity
 @Table(name = "commande_item")
 public class CommandeItem {
-
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private int id;
