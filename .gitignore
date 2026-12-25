@@ -31,3 +31,13 @@ build/
 
 ### VS Code ###
 .vscode/
+
+coffeshop-backend/target/
+coffeshop-backend/.mvn/wrapper/maven-wrapper.jar
+coffeshop-backend/mvnw
+coffeshop-backend/mvnw.cmd
+coffeshop-backend/.idea/
+coffeshop-backend/*.iml
+coffeshop-backend/.classpath
+coffeshop-backend/.project
+coffeshop-backend/.settings/
