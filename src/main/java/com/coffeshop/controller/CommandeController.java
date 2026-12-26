@@ -32,4 +32,8 @@ public class CommandeController {
     public List<Commande> findByEmail(@PathVariable String email) {
         return service.findByEmail(email);
     }
+    @PutMapping("/{id}")
+    public Commande update(@PathVariable int id, @RequestBody CommandeDTO dto) {
+        return service.updateCommande(id, dto);
+    }
 }
